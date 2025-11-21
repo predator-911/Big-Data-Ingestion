@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+.Python
+env/
+venv/
+.venv/
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+*.env.local
+
+# Byte-compiled / logs
+*.log
+
+# Misc
+.DS_Store
+
+
